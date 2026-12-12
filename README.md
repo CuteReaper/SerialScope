@@ -4,6 +4,8 @@ A Windows desktop application written in C++ using **wxWidgets**. It reads numer
 
 ## Features
 
+<img width="1172" height="760" alt="Screenshot 2026-12-12 232425" src="https://github.com/user-attachments/assets/d5a9df1b-d744-4da5-8205-b4ce3331a119" />
+
 - Detects available Windows COM ports and asks you to select one when the application starts.
 - Reads serial data at **9600 baud, 8 data bits, no parity, 1 stop bit (8N1)**.
 - Displays incoming values against elapsed time.
